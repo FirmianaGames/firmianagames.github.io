@@ -1,25 +1,39 @@
 <!doctype html>
 <html lang="zh-Hans">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>双人炮台对决隐私政策 · TapTap 国内版</title>
+<title>双人炮台对决隐私政策 · TapTap 国内 Android 版</title>
 <style>html{color-scheme:light dark}body{max-width:46rem;margin:3rem auto;padding:0 1.25rem;font:1rem/1.8 system-ui,sans-serif}h1,h2{line-height:1.3}a{overflow-wrap:anywhere}</style>
+</head>
+<body>
 <main>
 <h1>双人炮台对决隐私政策</h1>
-<p>生效日期：<time datetime="2026-11-25">2026 年 11 月 25 日</time></p>
-<p>适用范围：TapTap 国内版 Android 应用（com.firmianagames.turretduel.cn）。游戏由梧桐树（Firmiana）提供。</p>
+<p>更新日期：<time datetime="2026-11-27">2026 年 11 月 27 日</time></p>
+<p>适用范围： TapTap 国内 Android 版 1.0.0（版本号 5，应用包名 com.firmianagames.turretduel.cn）。游戏由梧桐树（Firmiana）提供。</p>
+
 <h2>本机游戏数据</h2>
 <p>语言、音量、关卡进度、技能配置等游戏数据保存在设备上，用于恢复游戏进度和设置。游戏没有自建账号服务和云存档。您可在系统的应用设置里清除存储空间或卸载应用。清除数据后，设备中的进度可能无法恢复。</p>
+
 <h2>TapTap 登录、实名认证与防沉迷</h2>
-<p>您同意本政策后，应用才初始化 TapSDK。TapTap 登录需要网络连接。游戏使用 TapTap 提供的账号标识来请求实名和防沉迷核验，并根据核验结果决定是否可以进入或继续游戏。同一设备上的合作和竞技由两人本地操作。</p>
-<p>易玩（上海）网络科技有限公司通过 TapSDK 提供这些服务。为完成登录和核验，SDK 可能处理 TapTap 账号标识、认证状态、网络及 Wi-Fi 状态、Android ID、操作系统和设备型号、CPU 与内存等设备信息。实名认证资料在 TapTap 的认证流程提交，游戏不自行保存您填写的姓名或身份证号码。请查看 <a href="https://developer.taptap.cn/docs/sdk/start/agreement/">TapSDK 隐私政策</a>，了解 SDK 各项处理活动、保存和权利申请方式。</p>
+<p>您点击同意本政策后，游戏才主动启动 TapTap 登录和实名认证、防沉迷服务。TapTap 登录需要网络连接。游戏申请 TapTap 的基础信息授权，使用当前应用的 TapTap 账号标识（OpenID）请求实名和防沉迷核验，并根据核验结果决定是否可以进入或继续游戏。同一设备上的合作和竞技由两人本地操作。</p>
+<p>易玩（上海）网络科技有限公司通过 TapSDK 4.11.1 的核心、登录和合规认证模块提供这些服务。为完成登录和核验，SDK 可能处理 TapTap 账号标识、认证状态、网络类型和连接状态、Android ID、操作系统版本、设备型号、CPU 与内存等信息。实名认证资料在 TapTap 的认证流程提交，游戏不自行保存您填写的姓名或身份证号码。SDK 在设备上保存 TapTap 登录状态，退出 TapTap 登录后需要重新登录。有关 SDK 的数据处理活动、保存和权利申请方式，请查阅<a href="https://developer.taptap.cn/docs/sdk/start/agreement/">《TapSDK 隐私政策》</a>。</p>
+<p>Android 启动应用时会加载随 SDK 打包的组件。其中 TapTap 基础组件会保存应用上下文并注册应用界面生命周期回调，TapSDK 携带的 Themis Lite 组件会注册应用上下文。</p>
 <p>您可拒绝同意并退出，或在游戏设置中退出 TapTap 登录。登录和实名核验是进入国内版游戏的前提。下次打开游戏时会重新确认隐私政策。</p>
-<h2>可选的激励视频</h2>
-<p>启用激励视频的版本中，您同意本政策并主动点击观看广告后，游戏会调用由上海艾得蒽数字科技有限公司及其关联方提供的 TapADN SDK。该功能用于观看广告后获取合作救援权益，您可以跳过观看并继续使用其他游戏功能。游戏将广告是否满足奖励条件的结果用于发放本次救援权益。</p>
-<p>TapADN 可能处理设备型号和系统版本、IP 地址等网络信息、应用包名和版本，以及广告展示和点击等交互信息，用于广告投放、效果统计与反作弊。本游戏的广告接入关闭个性化广告推荐。关于具体数据类型、处理方式及如何行使相关权利，请查看 <a href="https://ssp.dirichlet.cn/docs/agreement/">TapADN SDK 隐私政策</a>。</p>
+
+<h2>Android 权限和随包组件</h2>
+<ul>
+<li>联网、读取网络连接状态和 Wi-Fi 状态，用于建立连接并判断 TapTap 登录和核验所需的网络是否有效。</li>
+<li>设备唤醒锁、修改音频设置和振动，用于游戏运行期间的屏幕、声音和振动功能。</li>
+<li>应用内部广播接收权限用于限制内部广播的访问，属于应用签名级权限。</li>
+</ul>
+<p>这版游戏未启用激励广告和 TapADN，也未申请定位、相机、麦克风、通讯录、电话状态或共享媒体读取权限。游戏提供 TapTap 登录，游戏进度保存在本机。</p>
+
 <h2>未成年人</h2>
 <p>未成年人应在监护人指导下阅读本政策，未满十四周岁的用户应取得监护人同意。监护人可通过下方联系方式了解未成年人信息处理情况并提出权利请求。</p>
+
 <h2>联系及权利</h2>
-<p>如需查询、更正、删除个人信息、撤回同意或投诉，请通过 <a href="mailto:wucun947845441@gmail.com">wucun947845441@gmail.com</a> 联系我们。为处理您主动发送的反馈，我们会使用邮件中的联系方式及问题描述。由 TapTap 直接处理的数据，可通过 TapTap 隐私政策所列渠道向 TapTap 提出请求。政策更新将在本页和应用中告知。</p>
+<p>如需查询、更正、删除个人信息、撤回同意或投诉，请通过<a href="mailto:wucun947845441@gmail.com">wucun947845441@gmail.com</a>联系我们。为处理您主动发送的反馈，我们会使用邮件中的联系方式及问题描述。由 TapTap 直接处理的数据，可通过<a href="https://developer.taptap.cn/docs/sdk/start/agreement/">《TapSDK 隐私政策》</a>所列渠道向 TapTap 提出请求。政策更新将在本页和应用中告知。</p>
 </main>
+</body>
 </html>
